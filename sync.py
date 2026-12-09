@@ -3,7 +3,7 @@
 python sync.py            copy new/changed files
 python sync.py --dry-run  only show what would happen
 python sync.py --delete   also remove from the stick what is no longer on the PC
-python sync.py 192.168.1.8  work on another stick (default 192.168.1.9)
+python sync.py 192.168.1.50 work on another stick (default 192.168.1.9, edit IP below)
 """
 import http.client, json, re, shlex, shutil, subprocess, sys, tempfile, zipfile
 from urllib.parse import quote

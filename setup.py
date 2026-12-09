@@ -1,7 +1,7 @@
 """Set up RetroArch on a new Fire Stick, then run sync.py on it.
 
-python setup.py 192.168.1.8           configure the stick and copy the games
-python setup.py 192.168.1.8 --format  same, and format an unreadable SD card first (ERASES IT)
+python setup.py 192.168.1.50           configure the stick and copy the games
+python setup.py 192.168.1.50 --format  same, and format an unreadable SD card first (ERASES IT)
 
 Before: enable ADB debugging on the stick. RetroArch is installed if missing.
 """
