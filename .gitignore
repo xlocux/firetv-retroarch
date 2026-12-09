@@ -1,0 +1,9 @@
+# whitelist: everything is ignored unless listed here, so ROMs, BIOS files and downloads can never be committed
+*
+!.gitignore
+!README.md
+!sync.py
+!setup.py
+!autoconfig/
+!autoconfig/android/
+!autoconfig/android/Amazon Fire TV Remote.cfg
