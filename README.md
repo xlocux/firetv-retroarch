@@ -10,7 +10,7 @@ Drop your games in folders on the PC. `sync.py` copies them to the stick's SD ca
 
 - Python 3.10+ and [`adb`](https://developer.android.com/tools/releases/platform-tools) in your `PATH`
 - A Fire TV Stick with **ADB debugging** on (Settings → My Fire TV → Developer options)
-- A microSD card the stick can read: **FAT32** (Fire OS refuses exFAT)
+- Extra storage, because the stick's own is tiny: a microSD in a USB card reader on a **Micro USB OTG cable with a power input** (the 2-in-1 type; the stick's port can't power the reader alone). The card must be **FAT32**, Fire OS refuses exFAT. A network share is an alternative I haven't tried.
 - Tested on Fire TV Stick HD (AFTSS) and 4K (AFTMM), RetroArch 1.22.2
 
 ## Layout
