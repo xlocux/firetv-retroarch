@@ -2,6 +2,7 @@
 *
 !.gitignore
 !README.md
+!LICENSE
 !sync.py
 !setup.py
 !autoconfig/

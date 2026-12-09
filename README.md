@@ -62,6 +62,22 @@ The stick keeps cores in RetroArch's private folder, which `adb` can't write to.
 - A game can need a different core than its folder: see `GAME_CORES`. FinalBurn Neo is faster than MAME on a Stick HD and runs sets MAME rejects when only PROM/PAL files are missing.
 - PlayStation BIOS goes in `system/` (e.g. `scph1001.bin`); everything under `system/` is copied to RetroArch's system folder.
 
+## BIOS files
+
+They are copyrighted, so they are not in this repo (the `.gitignore` is a whitelist to keep it that way). What you need, and how to recognise the right file:
+
+| File | Goes in | Needed for | How to check it |
+|---|---|---|---|
+| `neogeo.zip` | `NeoGeo/` | Neo Geo | the complete set from the MAME ROM set (38 files). It must contain `sp-s3.sp1` (CRC32 `91b64be3`), `sm1.sm1` (`94416d67`) and `sfix.sfix` (`c2ea0cfd`). An older or trimmed one fails silently |
+| `skns.zip` | `MAME/` | Gals Panic S and other Super Kaneko Nova games | contains `sknse2.u10` (CRC32 `e2b9d7d1`) |
+| `scph1001.bin` | `system/` | PlayStation | 512 KB, MD5 `924e392ed05558ffdb115408c263dccf` |
+
+For arcade sets, FinalBurn Neo errors only show on the TV screen, not in the log: look at the picture first.
+
+## License
+
+MIT, see `LICENSE`. The controller profiles in `autoconfig/` come from [libretro/retroarch-joypad-autoconfig](https://github.com/libretro/retroarch-joypad-autoconfig).
+
 ## Cheats
 
 FinalBurn Neo reads `.ini` cheat files from `system/fbneo/cheats/`. Get them from [finalburnneo/FBNeo-cheats](https://github.com/finalburnneo/FBNeo-cheats), drop the ones you want there, run `sync.py`. In game: Start + Select → Core Options → cheats. Games must run on FinalBurn Neo (`GAME_CORES`). For console games use RetroArch's Online Updater → Update Cheats.
