@@ -62,6 +62,16 @@ The stick keeps cores in RetroArch's private folder, which `adb` can't write to.
 - A game can need a different core than its folder: see `GAME_CORES`. FinalBurn Neo is faster than MAME on a Stick HD and runs sets MAME rejects when only PROM/PAL files are missing.
 - PlayStation BIOS goes in `system/` (e.g. `scph1001.bin`); everything under `system/` is copied to RetroArch's system folder.
 
+## Let Claude do it
+
+If you use [Claude Code](https://docs.claude.com/en/docs/claude-code/overview), you can hand the whole job to it. This folder has a `CLAUDE.md` with the rules it needs (screenshot the TV before diagnosing, kill RetroArch before editing its config, never format without asking).
+
+1. Install Claude Code and open a terminal in this folder: `claude`.
+2. Make sure `adb` works from that terminal and the stick has ADB debugging on.
+3. Ask in plain words: *"sync the new games to 192.168.1.50"*, *"Blood Bros doesn't start, check the screen"*, *"set up my second stick"*.
+
+It runs the scripts, reads screenshots of the TV, fixes sets, and tunes games. It will ask before anything destructive. You still bring the ROMs, the BIOS files and a hand on the remote for the cores.
+
 ## BIOS files
 
 They are copyrighted, so they are not in this repo (the `.gitignore` is a whitelist to keep it that way). What you need, and how to recognise the right file:
